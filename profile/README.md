@@ -22,14 +22,15 @@
 
 | Project | Description | Stack | Live |
 | :--- | :--- | :--- | :--- |
-| **[devpad.therama.dev](https://github.com/therama-dev/devpad.therama.dev)** | Modern standalone-component note-taking app | Angular 20, Signals, Tailwind CSS, Supabase | [devpad.therama.dev](https://devpad.therama.dev) |
+| **[therama.dev](https://github.com/therama-dev/therama.dev)** | Personal Website Landing Page | JavaScript | [therama.dev](https://therama-dev.vercel.app) |
 | **[apps.therama.dev](https://github.com/therama-dev/apps.therama.dev)** | Central showcase & deployment tracker for all apps | React, TypeScript, Tailwind CSS, Supabase | [Live](https://apps-therama-dev.vercel.app) |
-| **[codespark.therama.dev](https://github.com/therama-dev/codespark.therama.dev)** | Open-source online multi-language compiler focused on simplicity and privacy | JavaScript | — |
-| **[cloudnotes.click](https://github.com/therama-dev/cloudnotes.click)** / **[logit](https://github.com/therama-dev/logit)** | Cloud-based note & logging platform with FastAPI backend | Angular 19, TypeScript, Python FastAPI | [Live](https://cloudnotes-click.vercel.app) |
-| **[md.therama.dev](https://github.com/therama-dev/md.therama.dev)** | Clean web-based Markdown workspace | TypeScript | [Live](https://md-therama-dev.vercel.app) |
-| **[chat.therama.dev](https://github.com/therama-dev/chat.therama.dev)** | Real-time web chat application | TypeScript | [Live](https://chat-therama-dev.vercel.app) |
-| **[toolkit](https://github.com/therama-dev/toolkit)** | Reusable Angular utility & component toolkit | TypeScript, Angular | — |
-| **[KidsCuratedPlayer](https://github.com/therama-dev/KidsCuratedPlayer)** | Curated media player for Android | Kotlin | — |
+| **[md.therama.dev](https://github.com/therama-dev/md.therama.dev)** | Local-first Markdown AI workspace in the browser | TypeScript | [Live](https://md-therama-dev.vercel.app) |
+| **[spellb](https://github.com/therama-dev/spellb)** | Spelling Quest Adventure — child-friendly spelling practice game | TypeScript | [Live](https://spellb.vercel.app) |
+| **[alphabets.therama.dev](https://github.com/therama-dev/alphabets.therama.dev)** | Happy Letters — interactive typing game for kids | React, TypeScript | [Live](https://alphabets-therama-dev.vercel.app) |
+| **[news.therama.dev](https://github.com/therama-dev/news.therama.dev)** | Fast, read-only AI news aggregator | TypeScript, Supabase | [Live](https://news-therama-dev.vercel.app) |
+| **[reelcast.therama.dev](https://github.com/therama-dev/reelcast.therama.dev)** | Reelcast web application | TypeScript | [Live](https://reelcast-therama-dev.vercel.app) |
+| **[portfolio.therama.dev](https://github.com/therama-dev/portfolio.therama.dev)** | Developer portfolio website | TypeScript | [portfolio.therama.dev](https://portfolio.therama.dev) |
+| **[KidsCuratedPlayer](https://github.com/therama-dev/KidsCuratedPlayer)** | Curated local video player for kids on Android | Kotlin | — |
 
 ---
 
