@@ -1,0 +1,42 @@
+name: Reusable AI Code Review - Vercel
+
+on:
+  workflow_call:
+    inputs:
+      model:
+        description: Vercel AI Gateway model ID
+        required: false
+        type: string
+        default: "google/gemini-2.5-flash"
+      reasoning_effort:
+        description: Optional reasoning effort level (low, medium, high)
+        required: false
+        type: string
+        default: ""
+      max_diff_chars:
+        description: Maximum PR diff length in characters before truncating
+        required: false
+        type: number
+        default: 60000
+    secrets:
+      VERCEL_AI_GATEWAY_API_KEY:
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  ai-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - name: Run Vercel AI Code Review
+        uses: therama-dev/.github/.github/actions/vercel-ai-review@main
+        with:
+          vercel-ai-gateway-api-key: ${{ secrets.VERCEL_AI_GATEWAY_API_KEY }}
+          github-token: ${{ github.token }}
+          model: ${{ inputs.model }}
+          reasoning-effort: ${{ inputs.reasoning_effort }}
+          max-diff-chars: ${{ inputs.max_diff_chars }}
